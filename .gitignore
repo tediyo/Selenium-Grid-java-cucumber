@@ -1,0 +1,132 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+*.log.*
+hs_err_pid*.log
+replay_pid*.log
+
+# Test reports and results
+target/surefire-reports/
+target/cucumber-reports/
+target/html-reports/
+*.html
+*.xml
+*.json
+!pom.xml
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+bin/
+.metadata
+
+# IDE - VS Code
+.vscode/
+*.code-workspace
+
+# IDE - NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# OS - Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# OS - macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# OS - Linux
+*~
+.directory
+.Trash-*
+
+# Browser profiles and debug data
+EdgeDebugProfile*/
+ChromeDebugProfile*/
+FirefoxDebugProfile*/
+C:/EdgeDebugProfile*/
+C:/ChromeDebugProfile*/
+C:/FirefoxDebugProfile*/
+
+# Selenium Grid
+selenium-server-*.jar
+grid-logs/
+grid-screenshots/
+
+# Driver executables (optional - uncomment if you don't want to commit drivers)
+# drivers/*.exe
+# drivers/*.dmg
+# drivers/*.zip
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Application specific
+application.properties.local
+config/local.properties
+
+# Build artifacts
+*.war
+*.ear
+*.jar
+!mvnw
+!mvnw.cmd
+!*.jar.sha1
+
+# Coverage reports
+coverage/
+*.coverage
+.nyc_output/
+
+# Package files
+*.rar
+*.7z
+*.zip
+!mvnw.zip
+
+# Backup files
+*.bak
+*.backup
+*~
+
